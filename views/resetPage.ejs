@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Reset Password Page</h1>
+    <form action="/reset-password?token=<%= resetData.token %>" method="POST">
+        <input type="hidden" name="token" value="<%= resetData.token %>">
+        <input type="hidden" name="user_id" value="<%= resetData.user_id %>">
+        <input type="password" placeholder="password" name="password"><br><br>
+        <input type="password" placeholder="confirm password" name="c_password"><br><br>
+
+        <button>Reset Now</button>
+    </form>
+
+
+</body>
+
+</html>
